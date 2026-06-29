@@ -1,0 +1,8 @@
+streamlit
+numpy
+pandas
+plotly
+scikit-learn
+qrcode
+Pillow
+openpyxl
